@@ -1,5 +1,5 @@
 # Status Updates
-***
+
 ## Week 3 (26.10-)
 * Picked project idea: Prompt #11 (Moodle)
 * Assigned team roles: 
