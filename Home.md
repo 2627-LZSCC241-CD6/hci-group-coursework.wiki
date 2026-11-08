@@ -14,3 +14,16 @@
 * Identified Target Users:
 > * Students learning hardware assembly
 > * Home users repairing or building a home PC
+* Identified Core Scenarios:
+> 1. Unplug the power cable from the back of the computer case;
+> 2. Unscrew the four screws on each corner of the glass side panel to unlock the side panel;
+> 3. Lift the glass side panel to remove it and expose the motherboard;
+> 4. Click the top plastic clip on the RAM slot to unlock the memory stick;
+> 5. Click the bottom plastic clip on the RAM slot to fully release the stick;
+> 6. Click the old RAM stick to pull it out of the slot;
+> 7. Click the RAM slot to place a new memory stick in the slot;
+> 8. Click the top plastic clip on the RAM slot to lock the new memory stick;
+> 9. Click the bottom plastic clip on the RAM slot to fully lock the new memory stick;
+> 10. Click the glass side panel back into place and screw it in.
+- Distraction: TBD
+- Hazard Event: TBD
