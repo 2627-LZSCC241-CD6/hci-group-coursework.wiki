@@ -40,8 +40,9 @@
 * Defined system robustness requirements for handling wrong parts, skipped steps, or lost places
 
 > The committed comments on issues [#2](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/issues/2) and its children [#3](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/issues/3), [#4](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/issues/4), [#5](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/issues/5), [#6](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/issues/6) have been rejected in their current states by the project manager due to a lack of sources, a missing AI usage declaration, and inconsistency across issues. The assignee was requested to realign their findings and submit a more organized commit to the Kanban board.
+> — 08.11.2026
 
-> A new version was submitted on 08.11, which was accepted.
+> A new version was submitted on 09.11, which was accepted.
 
 ***
 ## Week 5 (09.11-)
