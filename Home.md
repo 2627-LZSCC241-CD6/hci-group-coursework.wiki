@@ -8,7 +8,7 @@
   * Design Lead: [Yifan](https://github.com/TundraTlt7097)
   * Implementation Lead: [Yan](https://github.com/yani0s)
   * Evaluation Lead: [Javidan](https://github.com/javidanhajiyev12)
-  * Documentation Lead: [Ali](https://github.com/quack-b1), [Doga](https://github.com/dogasenyuz)
+  * Documentation Lead: [Ali](https://github.com/quack-b1), [Doğa](https://github.com/dogasenyuz)
 ***
 ## Week 4 (02.11-)
 * Identified Target Users:
@@ -49,3 +49,8 @@
 ### Design & Low-Fidelity Prototyping (by Yifan)
 * Three interface sketches were committed to the repo via [PR #44](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/pull/44)
 * The secondary distraction task and its sketch were committed to the repo via [PR #45](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/pull/45)
+* A basic clickable HTML-based prototype was committed to the repo via [PR #46](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/pull/46)
+  * The user can see the current steps
+  * The hazard event is perceived as a full-screen modal
+  * Clickable areas of the task are highlighted with a hollow circle
+  * A pop-up warning in the corner of the screen for incorrect steps
