@@ -54,3 +54,6 @@
   * The hazard event is perceived as a full-screen modal
   * Clickable areas of the task are highlighted with a hollow circle
   * A pop-up warning in the corner of the screen for incorrect steps
+
+### Full Technical Implementation (by Yan)
+* All design images uploaded to [/_assets](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/tree/main/_assets) by [Ali](https://github.com/quack-b1)
