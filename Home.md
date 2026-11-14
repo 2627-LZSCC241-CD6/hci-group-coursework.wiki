@@ -1,6 +1,6 @@
 # Status Updates
 
-## Week 3 (26.10-)
+## Week 3 (26.10–)
 * Picked project idea: Prompt #11 (Moodle)
 * Assigned team roles: 
   * Project Manager: [Ali](https://github.com/quack-b1) 
@@ -10,7 +10,7 @@
   * Evaluation Lead: [Javidan](https://github.com/javidanhajiyev12)
   * Documentation Lead: [Ali](https://github.com/quack-b1), [Doğa](https://github.com/dogasenyuz)
 ***
-## Week 4 (02.11-)
+## Week 4 (02.11–)
 * Identified Target Users:
   * Students learning hardware assembly
   * Home users repairing or building a home PC
@@ -45,7 +45,7 @@
 > A new version was submitted on 09.11, which was accepted.
 
 ***
-## Week 5 (09.11-)
+## Week 5 (09.11–)
 ### Design & Low-Fidelity Prototyping (by Yifan)
 * Three interface sketches were committed to the repo via [PR #44](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/pull/44)
 * The secondary distraction task and its sketch were committed to the repo via [PR #45](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/pull/45)
@@ -57,3 +57,6 @@
 
 ### Full Technical Implementation (by Yan)
 * All design images uploaded to [/_assets](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/tree/main/_assets) by [Ali](https://github.com/quack-b1)
+* Fully functional prototype submitted and merged via [PR #47](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/pull/47)
+* Various important feedback given on PR to be kept in mind for the next prototype
+* Repo reorganization
