@@ -60,3 +60,7 @@
 * Fully functional prototype submitted and merged via [PR #47](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/pull/47)
 * Various important feedback given on PR to be kept in mind for the next prototype
 * Repo reorganization
+
+***
+## Week 6 (16.11–)
+* Comments from prototype 1 corrected in prototype 2 and merged via [PR #49](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/pull/49)
