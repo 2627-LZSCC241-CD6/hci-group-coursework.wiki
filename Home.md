@@ -64,3 +64,9 @@
 ***
 ## Week 6 (16.11–)
 * Comments from prototype 1 corrected in prototype 2 and merged via [PR #49](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/pull/49)
+
+***
+## Week 7 (23.11–)
+* Added GPU replacement to core scenarios
+* Revisited the secondary distraction task to brainstorm an alternative, more relevant task
+* Began redesign of prototype to include a menu navigator with multiple tabs to simulate the three initial sketches
