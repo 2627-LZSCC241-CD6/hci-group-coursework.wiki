@@ -70,3 +70,4 @@
 * Added GPU replacement to core scenarios
 * Revisited the secondary distraction task to brainstorm an alternative, more relevant task
 * Began redesign of prototype to include a menu navigator with multiple tabs to simulate the three initial sketches
+* Secondary distraction task removed, per Dr. Akbarinia's feedback
