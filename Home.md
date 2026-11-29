@@ -1,6 +1,7 @@
 # Status Updates
 
 ## Week 3 (26.10–)
+### Setup & Definition (by Ali)
 * Picked project idea: Prompt #11 (Moodle)
 * Assigned team roles: 
   * Project Manager: [Ali](https://github.com/quack-b1) 
@@ -9,8 +10,10 @@
   * Implementation Lead: [Yan](https://github.com/yani0s)
   * Evaluation Lead: [Javidan](https://github.com/javidanhajiyev12)
   * Documentation Lead: [Ali](https://github.com/quack-b1), [Doğa](https://github.com/dogasenyuz)
+
 ***
 ## Week 4 (02.11–)
+### Setup & Definition (by Ali)
 * Identified Target Users:
   * Students learning hardware assembly
   * Home users repairing or building a home PC
@@ -63,11 +66,18 @@
 
 ***
 ## Week 6 (16.11–)
-* Comments from prototype 1 corrected in prototype 2 and merged via [PR #49](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/pull/49)
+* (by Yan) Comments from prototype 1 corrected in prototype 2 and merged via [PR #49](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/pull/49)
 
 ***
 ## Week 7 (23.11–)
-* Added GPU replacement to core scenarios
-* Revisited the secondary distraction task to brainstorm an alternative, more relevant task
-* Began redesign of prototype to include a menu navigator with multiple tabs to simulate the three initial sketches
-* Secondary distraction task removed, per Dr. Akbarinia's feedback
+* (by Ali) Added GPU replacement to core scenarios
+* (by Yan) Revisited the secondary distraction task to brainstorm an alternative, more relevant task
+* (by Yan) Began redesign of prototype to include a menu navigator with multiple tabs to simulate the three initial sketches
+* (by Yan) Secondary distraction task removed, per Dr. Akbarinia's feedback
+
+### Testing with Real Users (by Javidan)
+* Selected 4 users to test the program in an alternating pattern
+* Prepared survey questions
+
+***
+## Week 8 (30.11–)
