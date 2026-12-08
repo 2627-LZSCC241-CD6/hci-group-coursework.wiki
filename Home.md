@@ -81,3 +81,19 @@
 
 ***
 ## Week 8 (30.11–)
+* **Prototype development:** Completed the prototype v3.1 refinements and removed the secondary task.
+* **Final implementation:** Merged Prototype v3 via [PR #52](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/pull/52) and added tabs, the procedure menu, GPU procedure, and system-meltdown behavior.
+* **Testing:** User testing, survey preparation, pilot testing, recruitment, and test-order variation were completed.
+* **Ubuntu compatibility:** Confirmed and closed.
+* **Code delivery:** Tagged the final version in GitHub.
+
+***
+## Week 9 (07.12–)
+* **Prototype v4:** Completed and merged the two-mode page tour and general prototype cleanup.
+* **Documentation:** Merged [PR #55](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/pull/55) to update the README, add the documentation to the [Wiki](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/wiki/Documentation), improve setup/run documentation, add the AI-use placeholder, update `.gitignore`, and fix an output error.
+* **Final delivery:** The final report and presentation work began; report conversion and presentation preparation remained outstanding.
+* **Code delivery:** Tagged updated version with typo fixes in GitHub.
+
+***
+## Week 10 (14.12–)
+* 
