@@ -81,11 +81,11 @@
 
 ***
 ## Week 8 (30.11–)
-* **Prototype development:** Completed the prototype v3.1 refinements and removed the secondary task.
-* **Final implementation:** Merged Prototype v3 via [PR #52](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/pull/52) and added tabs, the procedure menu, GPU procedure, and system-meltdown behavior.
-* **Testing:** User testing, survey preparation, pilot testing, recruitment, and test-order variation were completed.
-* **Ubuntu compatibility:** Confirmed and closed.
-* **Code delivery:** Tagged the final version in GitHub.
+* (by Yan) **Prototype development:** Completed the prototype v3.1 refinements and removed the secondary task.
+* (by Yan) **Final implementation:** Merged Prototype v3 via [PR #52](https://github.com/2627-LZSCC241-CD6/hci-group-coursework/pull/52) and added tabs, the procedure menu, GPU procedure, and system-meltdown behavior.
+* (by Javidan) **Testing:** User testing, survey preparation, pilot testing, recruitment, and test-order variation were completed.
+* (by Javidan) **Ubuntu compatibility:** Confirmed and closed.
+* (by Ali) **Code delivery:** Tagged the final version in GitHub.
 
 ***
 ## Week 9 (07.12–)
@@ -96,4 +96,6 @@
 
 ***
 ## Week 10 (14.12–)
+* (by Ali) Created final PowerPoint presentation.
+* (by Doğa) Wrote first draft of report pending feedback from final presentation.
 * 
